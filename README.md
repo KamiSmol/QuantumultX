@@ -1,2 +1,1 @@
 QuantumultX自用
-test
